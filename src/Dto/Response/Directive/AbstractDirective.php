@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\DirectiveType;
-use Symfony\Component\Serializer\Annotation;
+use Symfony\Component\Serializer\Attribute;
 use Jostkleigrewe\AlexaCoreBundle\Dto\Request\AlexaRequestRequestIntent;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 
 /**
@@ -26,7 +26,7 @@ abstract class AbstractDirective implements DirectiveInterface
      *
      * @var AlexaRequestRequestIntent $updatedIntent
      */
-    #[Annotation\SerializedName('updatedIntent')]
+    #[Attribute\SerializedName('updatedIntent')]
     public AlexaRequestRequestIntent $updatedIntent;
 
     /**

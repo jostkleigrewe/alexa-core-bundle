@@ -6,7 +6,7 @@ namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\AudioPlayerClearBehavior;
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\DirectiveType;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 
 /**
  * Data Transfer Object (DTO) for a directive.

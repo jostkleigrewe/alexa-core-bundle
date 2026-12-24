@@ -6,7 +6,7 @@ namespace Jostkleigrewe\AlexaCoreBundle\Dto\Request;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\RequestState;
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\RequestType;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 use DateTimeImmutable;
 

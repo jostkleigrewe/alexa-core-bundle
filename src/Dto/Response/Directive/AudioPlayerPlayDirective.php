@@ -7,7 +7,7 @@ namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive;
 use Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive\Items\AudioItem;
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\AudioPlayerBehavior;
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\DirectiveType;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 
 /**

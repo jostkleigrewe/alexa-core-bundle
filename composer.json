@@ -6,6 +6,7 @@
     "keywords": ["Jostkleigrewe", "Alexa", "Symfony", "Bundle"],
     "homepage": "https://projects.jostkleigrewe.com/jostkleigrewe/alexa-core-bundle/",
     "minimum-stability": "dev",
+    "prefer-stable": true,
     "license": "MIT",
     "authors": [
         {
@@ -21,15 +22,18 @@
     },
     "require": {
         "php": "^8.3",
-        "doctrine/doctrine-bundle": "^2.13",
+        "doctrine/doctrine-bundle": "^2.13 || ^3.1",
         "doctrine/orm": "^3.3",
-        "symfony/config": "^7.2",
-        "symfony/framework-bundle": "^7.2",
-        "symfony/http-client": "^7.2",
-        "symfony/serializer": "^7.2",
-        "symfony/uid": "^7.2",
-        "symfony/validator": "^7.2",
-        "zircote/swagger-php": "^5.0@dev"
+        "phpdocumentor/reflection-docblock": "^5.2 || ^6.0",
+        "symfony/config": "^7.4 || ^8.0",
+        "symfony/framework-bundle": "^7.4 || ^8.0",
+        "symfony/http-client": "^7.4 || ^8.0",
+        "symfony/property-access": "^7.4 || ^8.0",
+        "symfony/property-info": "^7.4 || ^8.0",
+        "symfony/serializer": "^7.4 || ^8.0",
+        "symfony/uid": "^7.4 || ^8.0",
+        "symfony/validator": "^7.4 || ^8.0",
+        "zircote/swagger-php": "^5.8"
     },
     "require-dev": {
         "jostkleigrewe/my-dev-environment": "dev-develop",
@@ -41,7 +45,7 @@
         "psalm/plugin-symfony": "^5.0",
         "rector/rector": "dev-main",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/phpunit-bridge": "7.3.x-dev",
+        "symfony/phpunit-bridge": "^7.4 || ^8.0",
         "symfony/test-pack": "^1.0",
         "vimeo/psalm": "^7.0"
     },

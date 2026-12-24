@@ -119,7 +119,7 @@ readonly class AlexaResponseService
     private function collectExceptionData(Throwable $throwable): array
     {
         $data = [
-            'error'   => new ReflectionClass($throwable)->getShortName(),
+            'error'   => (new ReflectionClass($throwable))->getShortName(),
             'message' => $throwable->getMessage(),
             'code'    => $throwable->getCode(),
             'file'    => $throwable->getFile(),
@@ -164,7 +164,7 @@ readonly class AlexaResponseService
      */
     protected function generateErrorMessage(Throwable $throwable): string
     {
-        return sprintf('Error of type %s in file %s, line %d: %s', new ReflectionClass($throwable)->getShortName(), basename($throwable->getFile()), $throwable->getLine(), $throwable->getMessage());
+        return sprintf('Error of type %s in file %s, line %d: %s', (new ReflectionClass($throwable))->getShortName(), basename($throwable->getFile()), $throwable->getLine(), $throwable->getMessage());
     }
 
     /**
@@ -177,6 +177,6 @@ readonly class AlexaResponseService
      */
     protected function generateErrorTitle(Throwable $throwable): string
     {
-        return new ReflectionClass($throwable)->getShortName();
+        return (new ReflectionClass($throwable))->getShortName();
     }
 }

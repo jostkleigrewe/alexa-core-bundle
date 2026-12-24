@@ -3,6 +3,7 @@
 <!-- https://docs.phpunit.de/en/11.5/configuration.html -->
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         cacheDirectory="var/test/phpunit"
          failOnDeprecation="true"
          failOnNotice="true"
          failOnWarning="true"
@@ -13,15 +14,13 @@
         <ini name="display_errors" value="1"/>
         <ini name="error_reporting" value="-1"/>
         <server name="APP_ENV" value="test" force="true"/>
+        <server name="KERNEL_CLASS" value="Jostkleigrewe\AlexaCoreBundle\Tests\TestKernel"/>
         <server name="SHELL_VERBOSITY" value="-1"/>
     </php>
 
     <testsuites>
-<!--        <testsuite name="Alexa Core Bundle Feature Test Suite">-->
-<!--            <directory>tests/Feature</directory>-->
-<!--        </testsuite>-->
-        <testsuite name="Alexa Core Bundle Unit Test Suite">
-            <directory>tests/Unit</directory>
+        <testsuite name="integration">
+            <directory>tests/Integration</directory>
         </testsuite>
     </testsuites>
 

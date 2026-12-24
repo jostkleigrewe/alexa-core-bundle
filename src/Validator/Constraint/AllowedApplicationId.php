@@ -25,7 +25,7 @@ class AllowedApplicationId extends Constraint
         ?array $groups = null,
         $payload = null
     ) {
-        parent::__construct([], $groups, $payload);
+        parent::__construct(groups: $groups, payload: $payload);
 
         $this->mode = $mode ?? $this->mode;
         $this->message = $message ?? $this->message;

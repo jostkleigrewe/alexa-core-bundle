@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Jostkleigrewe\AlexaCoreBundle\Dto\Request;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\RequestErrorType;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 
 /**

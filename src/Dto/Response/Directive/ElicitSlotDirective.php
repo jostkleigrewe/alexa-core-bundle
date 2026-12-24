@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\DirectiveType;
-use Symfony\Component\Serializer\Annotation;
+use Symfony\Component\Serializer\Attribute;
 use Symfony\Component\Validator\Constraints as Assert;
 
 /**
@@ -22,7 +22,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 class ElicitSlotDirective extends AbstractDirective
 {
     public function __construct(
-        #[Annotation\SerializedName('slotToElicit')]
+        #[Attribute\SerializedName('slotToElicit')]
         #[Assert\Type('string')]
         public string $slotToElicit,
     ) {

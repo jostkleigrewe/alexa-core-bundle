@@ -1,0 +1,48 @@
+{
+    "version": "1.0",
+    "session": {
+        "new": true,
+        "sessionId": "test-session",
+        "application": { "applicationId": "test-application" },
+        "user": { "userId": "test-user" },
+        "attributes": {}
+    },
+    "context": {
+        "System": {
+            "application": { "applicationId": "test-application" },
+            "user": { "userId": "test-user" },
+            "device": { "deviceId": "test-device", "supportedInterfaces": {} },
+            "apiEndpoint": "https://alexa.example",
+            "apiAccessToken": "test-token"
+        },
+        "AudioPlayer": { "playerActivity": "IDLE" },
+        "Viewport": {
+            "mode": "HUB",
+            "shape": "RECTANGLE",
+            "pixelWidth": 1280,
+            "pixelHeight": 800,
+            "currentPixelWidth": 1280,
+            "currentPixelHeight": 800,
+            "dpi": 160,
+            "touch": ["SINGLE"]
+        },
+        "Viewports": [
+            {
+                "type": "APL",
+                "id": "main",
+                "shape": "RECTANGLE",
+                "dpi": 160,
+                "presentationType": "STANDARD",
+                "canRotate": false
+            }
+        ],
+        "Advertising": { "advertisingId": "test-advertising", "limitAdTracking": true },
+        "Alexa.Presentation.APL": { "supportedInterfaces": { "runtime": { "maxVersion": "1.9" } } }
+    },
+    "request": {
+        "type": "LaunchRequest",
+        "requestId": "test-request",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "locale": "de-DE"
+    }
+}

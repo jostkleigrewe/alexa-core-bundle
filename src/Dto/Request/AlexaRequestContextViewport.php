@@ -6,7 +6,7 @@ namespace Jostkleigrewe\AlexaCoreBundle\Dto\Request;
 
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\ViewportMode;
 use Jostkleigrewe\AlexaCoreBundle\Enum\Dto\Response\ViewportShape;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 
 /**
@@ -74,7 +74,7 @@ final readonly class AlexaRequestContextViewport
         #[Assert\Type('array')]
         public array $keyboard = [],
 
-        //        #[Annotation\SerializedName('video')]
+        //        #[Attribute\SerializedName('video')]
         //        #[Assert\Valid]
         //        private ?AlexaRequestContextViewportVideo $video = null,
         //

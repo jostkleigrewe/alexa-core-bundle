@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response;
 
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\Serializer\Annotation\Context;
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\Context;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 use ArrayObject;
 use OpenApi\Attributes as OA;

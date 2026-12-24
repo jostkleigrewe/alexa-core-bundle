@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Jostkleigrewe\AlexaCoreBundle\Dto\Response;
 
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 use Symfony\Component\Validator\Constraints as Assert;
 use Jostkleigrewe\AlexaCoreBundle\Dto\Response\Directive\DirectiveInterface;
 
